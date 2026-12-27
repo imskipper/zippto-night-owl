@@ -15,7 +15,10 @@ retention analysis, A/B test readout, experiment lift and confidence interval, d
 pandas, dashboard, GitHub Pages, business analyst, Zippto, India AI Open, AccioJob.
 
 **Live dashboard:** https://imskipper.github.io/zippto-night-owl/dashboard.html
+**Logic behind every answer (PDF):** [logic-and-answers.pdf](logic-and-answers.pdf)
 **Report (PDF):** [report.pdf](report.pdf) · **Answers:** [answers.md](answers.md)
+**Streamlit version:** `app.py` in this repo (same filters, same numbers). Deployable on Streamlit Community Cloud
+from this repo, `main` branch, `app.py`; kept in the repo as a second, portable dashboard.
 
 | | Night (00–04) | Day (04–24) |
 |---|---|---|
