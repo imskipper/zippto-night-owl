@@ -106,7 +106,7 @@ part of the day and moves night margin in the opposite direction.
    within-customer comparison would.
 
 ## How this was built
-The question, the framing and every judgement call in here are mine. I used an AI assistant to write and run the analysis code and to help draft the report, and I have gone through every number and can defend it. The cleaning rules, the margin model and the experiment readout are the parts I would expect to be questioned on, and they are written out in logic-and-answers.pdf.
+This project is my work in the way that matters: the question, the approach, the cleaning rules, the margin model and every judgement call in it are mine. I used an AI assistant as a build partner. It wrote the code under my direction, produced the charts and drafted the write-ups, and I went through the numbers and signed off on the result. Where the assistant got something wrong, the AI judgment section says so.
 
 ## AI judgment (M7)
 
