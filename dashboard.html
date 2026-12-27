@@ -226,7 +226,7 @@ function hourChart(){
   const maxO = Math.max(...Object.values(m).map(v=>v.o),1);
   const step = (W-padL-10)/24;
   const cms = Object.keys(m).map(h=>m[h].o? m[h].cm/m[h].o:0);
-  const cmMin = Math.min(...cms,0), cmMax = Math.max(...cms,0);
+  const cmMin = Math.min(...cms,0) * 1.35 - 5, cmMax = Math.max(...cms,0) * 1.12 + 5;
   const ycm = v => padT + (cmMax-v)/((cmMax-cmMin)||1)*(H-padT-padB);
   let svg = `<svg viewBox="0 0 ${W} ${H}" width="100%" height="${H}">`;
   for(let h=0;h<24;h++){
