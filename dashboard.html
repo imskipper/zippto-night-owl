@@ -178,9 +178,12 @@ function kpis(rows){
 function barChart(el, items, opts){
   const W = el.clientWidth || 520, H = opts.height || 210, padL = 54, padB = 34, padT = 10;
   const vals = items.map(d=>d.value);
-  const max = Math.max(...vals, 0), min = Math.min(...vals, 0);
-  const span = (max - min) || 1;
-  const y = v => padT + (max - v)/span*(H-padT-padB);
+  let hi = Math.max(...vals, 0), lo = Math.min(...vals, 0);
+  if (hi === lo) hi = lo + 1;
+  const pad = (hi - lo) * 0.14;
+  hi += pad; if (lo < 0) lo -= pad;
+  const span = (hi - lo) || 1;
+  const y = v => padT + (hi - v)/span*(H-padT-padB);
   const bw = Math.min(46, (W-padL-10)/items.length*0.6);
   const step = (W-padL-10)/items.length;
   let svg = `<svg viewBox="0 0 ${W} ${H}" width="100%" height="${H}">`;
