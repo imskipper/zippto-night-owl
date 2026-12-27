@@ -6,6 +6,9 @@ night delivery since launch have cost **₹6.3 lakh** in contribution margin, an
 free-delivery subsidy that was meant to build the habit lifts night orders by 14.85%
 but stops paying by week 8.
 
+**Live dashboard:** https://imskipper.github.io/zippto-night-owl/dashboard.html
+**Report (PDF):** [report.pdf](report.pdf) · **Answers:** [answers.md](answers.md)
+
 | | Night (00–04) | Day (04–24) |
 |---|---|---|
 | Orders since launch | 29,343 | 144,383 |
