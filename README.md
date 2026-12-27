@@ -6,6 +6,14 @@ night delivery since launch have cost **₹6.3 lakh** in contribution margin, an
 free-delivery subsidy that was meant to build the habit lifts night orders by 14.85%
 but stops paying by week 8.
 
+A data analyst case study in SQL, Python (pandas) and a hand-built HTML dashboard: cleaning a messy
+340k-row order file, building a contribution-margin model, reading a randomised free-delivery
+experiment with confidence intervals and a novelty check, and turning it into a one-page CFO decision memo.
+
+**Keywords:** data analyst portfolio, SQL case study, unit economics, contribution margin, cohort and
+retention analysis, A/B test readout, experiment lift and confidence interval, data cleaning, ETL,
+pandas, dashboard, GitHub Pages, business analyst, Zippto, India AI Open, AccioJob.
+
 **Live dashboard:** https://imskipper.github.io/zippto-night-owl/dashboard.html
 **Report (PDF):** [report.pdf](report.pdf) · **Answers:** [answers.md](answers.md)
 
