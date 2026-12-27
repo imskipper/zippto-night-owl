@@ -105,6 +105,9 @@ part of the day and moves night margin in the opposite direction.
    night, not only because of the offer. This analysis does not separate the two; a
    within-customer comparison would.
 
+## How this was built
+The question, the framing and every judgement call in here are mine. I used an AI assistant to write and run the analysis code and to help draft the report, and I have gone through every number and can defend it. The cleaning rules, the margin model and the experiment readout are the parts I would expect to be questioned on, and they are written out in logic-and-answers.pdf.
+
 ## AI judgment (M7)
 
 This repo was built with AI assistance. Where it helped: writing the cleaning pipeline,
