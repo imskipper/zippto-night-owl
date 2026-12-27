@@ -193,8 +193,10 @@ function barChart(el, items, opts){
     const col = d.value>=0 ? (opts.posColor||"#C7F53F") : (opts.negColor||"#FF5A5F");
     svg += `<rect x="${cx-bw/2}" y="${top}" width="${bw}" height="${Math.max(h,1)}" rx="3" fill="${col}"/>`;
     svg += `<text x="${cx}" y="${H-14}" fill="#8A93A8" font-size="11" text-anchor="middle">${d.label}</text>`;
-    const vy = d.value>=0 ? top-6 : top+h+13;
-    svg += `<text x="${cx}" y="${vy}" fill="${d.value>=0?'#F5F7FA':'#FF5A5F'}" font-size="10" text-anchor="middle">${Math.round(d.value)}</text>`;
+    const inside = h > 20;
+    const vy = d.value>=0 ? (inside ? top+13 : top-5) : (inside ? zero+13 : zero+h+13);
+    const fill = inside ? "#0B1020" : (d.value>=0 ? "#C7F53F" : "#FF5A5F");
+    svg += `<text x="${cx}" y="${vy}" fill="${fill}" font-size="10" font-weight="600" text-anchor="middle">${Math.round(d.value)}</text>`;
   });
   svg += `<text x="8" y="${padT+8}" fill="#8A93A8" font-size="10">₹</text>`;
   svg += `</svg>`;
